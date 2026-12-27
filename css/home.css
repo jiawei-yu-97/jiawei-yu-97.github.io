@@ -8,3 +8,8 @@ html{scroll-snap-type:y mandatory}header{position:absolute;z-index:5;top:0;left:
 @media(max-width:700px){.strategy:has(details[open]){grid-template-rows:min(66%,390px) 1fr}.project-copy{padding-bottom:6px}.project h2{margin:10px 0}.project-nav a{width:30px;height:34px}}
 @media(max-height:500px){.project,.strategy:has(details[open]){grid-template-columns:1fr 1fr;grid-template-rows:100%}.project-copy{padding:44px 4vw 6px}.art{min-height:0}header{height:44px}.project h2{font-size:clamp(24px,5vw,48px)}}
 @media(prefers-reduced-motion:reduce){html{scroll-snap-type:none}}
+.lottery{background:#b6eac7;color:#172139}
+.lottery-art{display:grid;place-items:center;background:#a9d8fc}
+.lottery-art svg{width:85%;height:88%;font-family:Arial,sans-serif;transition:transform .45s}
+.lottery:hover svg{transform:rotate(4deg) scale(1.04)}
+@media(min-width:701px) and (min-height:501px){.lottery h2{font-size:min(6.2vw,100px)}}
